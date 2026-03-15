@@ -1,3 +1,4 @@
 obj/
 bin/
 obj/*
+obj/LameTunes.csproj.nuget.dgspec.json
