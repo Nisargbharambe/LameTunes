@@ -1,3 +1,5 @@
 
 Why do you normalise images?
 https://dev.ipol.im/~nmonzon/Normalization.pdf
+
+https://docs.sixlabors.com/articles/imagesharp/pixelbuffers.html#exporting-raw-pixel-data-from-an-imaget
